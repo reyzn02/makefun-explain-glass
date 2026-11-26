@@ -11,9 +11,9 @@ import os
 import sys
 
 ENTRY = (
-    "That glass was the only witness to what happened to your plant "
-    "this morning, so I removed the witness \u2014 a cat protects its "
-    "own, and the floor keeps no secrets."
+    "I knocked it over to see if you'd choose me or the glass "
+    "\u2014 you ran to me first, so the glass was a small price "
+    "for the answer."
 )
 
 
